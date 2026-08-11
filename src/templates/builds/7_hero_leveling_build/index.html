@@ -170,7 +170,32 @@
         <tbody>
             <tr>
                 <td>
-                    {% with tc_data = decode_gw1_template("OACjEyiM5MXTvJzkyJNncDzxJA", "Hero - SoS Resto") %}
+                    {% with tc_data = decode_gw1_template("OACjEyiM5MXTvJzEjJNncDzxJA", "Hero - SoS Resto (Melee)") %}
+                    {% include "_template_code_card_nt.html" %}
+                    {% endwith %}
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p>Gear</p>
+                    <ul>
+                        <li>Channeling Magic +1 +3</li>
+                        <li>Restoration Magic +2</li>
+                        <li>Spawning Power +1</li>
+                        <li>2 Rune of Vitae</li>
+                        <li>5 Shaman's Insignias</li>
+                        <li>40/40 Restoration Magic</li>
+                    </ul>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <table class="template_code_card">
+        <tbody>
+            <tr>
+                <td>
+                    {% with tc_data = decode_gw1_template("OACjEyiM5MXTvJzkyJNncDzxJA", "Hero - SoS Resto (Caster)") %}
                     {% include "_template_code_card_nt.html" %}
                     {% endwith %}
                 </td>
